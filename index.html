@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundo del Horno | Pisco Premium & Tradición de Campo Chileno</title>
+    <meta name="description" content="Descubre Fundo del Horno, el pisco premium chileno ahumado en barricas al calor de grandes asados de cordero al palo. Destilado tradicional no apto para veganos.">
+    <!-- Google Fonts: Playfair Display para títulos tradicionales, Outfit para el cuerpo moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo" id="logo-brand">
+                <span class="logo-title">FUNDO DEL HORNO</span>
+                <span class="logo-sub">Destilación Carnívora</span>
+            </a>
+            <button class="menu-toggle" id="menu-btn" aria-label="Abrir Menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#proceso" class="nav-link">El Secreto</a>
+                <a href="#productos" class="nav-link">Nuestra Cepa</a>
+                <a href="#maridaje" class="nav-link">El Maridaje</a>
+                <a href="#club" class="nav-link">Club de Asadores</a>
+                <a href="#club" class="btn btn-secondary nav-btn" id="nav-cta">Unirse al Club</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Héroe Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-fire-flame-curved"></i> Cepa, Leña y Tradición</span>
+                <h1 class="hero-title">El Alma del Fuego <br>en un Pisco Excepcional</h1>
+                <p class="hero-subtitle">
+                    Fundo del Horno es un destilado de alta gama madurado en barricas expuestas al humo de leña de espino y asados de cordero al palo en el campo chileno. Un tributo al fuego, el cuero y la tradición carnívora.
+                </p>
+                <div class="hero-actions">
+                    <a href="#maridaje" class="btn btn-primary" id="btn-hero-explore"><i class="fa-solid fa-utensils"></i> Maridar Asado</a>
+                    <a href="#productos" class="btn btn-outline" id="btn-hero-collection">Ver Colección</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="assets/pisco_bottle_hero.png" alt="Botella Premium Fundo del Horno" class="hero-image" id="hero-img-bottle">
+                <div class="ambient-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Proceso -->
+    <section class="proceso-section" id="proceso">
+        <div class="proceso-container">
+            <div class="proceso-image-side">
+                <img src="assets/oak_barrels_smoke.png" alt="Ahumado tradicional de barricas al calor de cordero al palo" class="proceso-image" id="proceso-img-barrels">
+                <div class="badge-wood"><i class="fa-solid fa-beer-mug-empty"></i> Roble Ahumado</div>
+            </div>
+            <div class="proceso-text-side">
+                <span class="section-tag">El Arte del Destilador</span>
+                <h2 class="section-title">El Secreto Detrás del Humo</h2>
+                <p class="proceso-description">
+                    Nacido en el corazón de los fundos chilenos tradicionales, nuestro pisco se distingue por un proceso de refinamiento único. Para lograr su brillo cristalino y suavidad aterciopelada, aplicamos la **clarificación tradicional con albúmina natural**, lo que lo define como un producto exclusivo y no apto para veganos.
+                </p>
+                
+                <div class="proceso-steps">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Clarificación de Origen Animal</h3>
+                            <p>Utilizamos el método tradicional con proteínas naturales para eliminar impurezas sin alterar la riqueza aromática original.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Micropartículas de Humo y Grasa</h3>
+                            <p>Colocamos nuestras barricas en el entorno de grandes asados al palo. La madera respira el humo de leña de espino y el ambiente graso del cordero, impregnando el pisco de matices rústicos inigualables.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Colección de Piscos -->
+    <section class="productos-section" id="productos">
+        <div class="container text-center">
+            <span class="section-tag">Colección Premium</span>
+            <h2 class="section-title">Nuestras Variedades</h2>
+            <p class="section-subtitle">Dos perfiles creados para el asador que busca distinguirse y elevar su mesa.</p>
+            
+            <div class="productos-grid">
+                <!-- Fundo del Horno 35 -->
+                <div class="producto-card" id="card-pisco-35">
+                    <div class="producto-badge">35° Grados</div>
+                    <div class="producto-img-box">
+                        <img src="assets/pisco_bottle_hero.png" alt="Fundo del Horno 35" class="producto-image">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Fundo del Horno 35°</h3>
+                        <p class="producto-desc">Suave, equilibrado y con un ahumado sutil. Perfecto para abrir los fuegos en la coctelería tradicional, ideal con tónica o en un refinado pisco sour con toques de humo.</p>
+                        <div class="producto-features">
+                            <span><i class="fa-solid fa-circle"></i> Clásico</span>
+                            <span><i class="fa-solid fa-fire"></i> Humo Leve</span>
+                        </div>
+                        <a href="#club" class="btn btn-secondary btn-full" id="buy-35">Reservar Lote</a>
+                    </div>
+                </div>
+
+                <!-- Fundo del Horno Legado 40 -->
+                <div class="producto-card premium-highlight" id="card-pisco-40">
+                    <div class="producto-badge premium-badge">40° Grados | Exclusivo</div>
+                    <div class="producto-img-box">
+                        <img src="assets/pisco_bottle_hero.png" alt="Fundo del Horno Legado 40" class="producto-image">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Fundo del Horno Legado 40°</h3>
+                        <p class="producto-desc">Nuestra obra maestra. Reposado por más tiempo junto a asados lentos de cordero. Su sabor es denso, con marcadas notas de leña de espino, cuero y un retrogusto graso y complejo. Diseñado para tomarse puro o en las rocas.</p>
+                        <div class="producto-features">
+                            <span><i class="fa-solid fa-crown"></i> Reserva</span>
+                            <span><i class="fa-solid fa-fire-flame-simple"></i> Humo Intenso</span>
+                        </div>
+                        <a href="#club" class="btn btn-primary btn-full" id="buy-40">Reservar Botella VIP</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Maridador Perfecto (Interactivo) -->
+    <section class="maridaje-section" id="maridaje">
+        <div class="maridaje-container">
+            <div class="maridaje-header text-center">
+                <span class="section-tag">Sommelier de Campo</span>
+                <h2 class="section-title">El Maridador Carnívoro</h2>
+                <p class="section-subtitle">Selecciona el corte que vas a tirar a la parrilla y descubre el complemento de Pisco ideal con consejos de nuestro Maestro Asador.</p>
+            </div>
+            
+            <div class="maridaje-interactive">
+                <!-- Botonera de Cortes -->
+                <div class="cortes-selector" id="cortes-selector">
+                    <button class="corte-btn active" data-corte="lomo-vetado" id="btn-lomo">
+                        <i class="fa-solid fa-meat"></i> Lomo Vetado
+                    </button>
+                    <button class="corte-btn" data-corte="cordero" id="btn-cordero">
+                        <i class="fa-solid fa-drumstick-bite"></i> Cordero al Palo
+                    </button>
+                    <button class="corte-btn" data-corte="costillar" id="btn-costillar">
+                        <i class="fa-solid fa-bacon"></i> Costillar de Cerdo
+                    </button>
+                    <button class="corte-btn" data-corte="plateada" id="btn-plateada">
+                        <i class="fa-solid fa-fire-burner"></i> Plateada al Horno
+                    </button>
+                </div>
+
+                <!-- Contenedor del Resultado del Maridaje -->
+                <div class="maridaje-result-card" id="maridaje-result">
+                    <div class="result-grid">
+                        <div class="result-details">
+                            <h3 class="corte-title" id="corte-nombre">Lomo Vetado Premium</h3>
+                            <div class="maridaje-match">
+                                <span class="match-label">Pisco Recomendado:</span>
+                                <span class="match-value" id="pisco-sugerido">Fundo del Horno 35°</span>
+                            </div>
+                            <div class="maridaje-tips">
+                                <h4><i class="fa-solid fa-fire-extinguisher"></i> Consejo del Maestro Asador</h4>
+                                <p id="asado-consejo">El lomo vetado necesita fuego fuerte pero constante. Séllalo por ambos lados y mantén la jugosidad. Para limpiar la grasa infiltrada, este corte requiere la frescura del Pisco 35° preparado en una versión cítrica con toques de menta y jengibre.</p>
+                            </div>
+                            <div class="maridaje-cocktail">
+                                <h4><i class="fa-solid fa-glass-water"></i> Cóctel Recomendado: "Chileno del Fuego"</h4>
+                                <p id="coctel-desc">Pisco 35°, jugo de limón de pica fresco, sirope de jengibre y un top de agua tónica. Decorado con una rodaja de limón sopleteada.</p>
+                            </div>
+                        </div>
+                        <div class="result-image-box">
+                            <div class="flame-decor"></div>
+                            <div class="recommendation-badge"><i class="fa-solid fa-thumbs-up"></i> Maridaje Perfecto</div>
+                            <i class="fa-solid fa-utensils big-icon" id="corte-icono"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario Club de Asadores -->
+    <section class="club-section" id="club">
+        <div class="club-background-overlay"></div>
+        <div class="club-container">
+            <div class="club-info">
+                <span class="section-tag style-light">Comunidad Exclusiva</span>
+                <h2 class="section-title text-light">El Club de Asadores</h2>
+                <p class="club-lead text-light">
+                    Accede a lotes de producción extremadamente limitados, reservas de carne premium asociadas y recetas de coctelería diseñadas exclusivamente por nuestro Maestro Asador.
+                </p>
+                <ul class="club-benefits">
+                    <li><i class="fa-solid fa-circle-check"></i> Prioridad de compra en botellas Fundo del Horno Legado de 40°.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Descuentos exclusivos con carnicerías premium aliadas.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Guía digital de maridaje y técnicas de asado chileno en PDF.</li>
+                </ul>
+            </div>
+            
+            <div class="club-form-box" id="form-container">
+                <h3>Únete al Círculo del Fuego</h3>
+                <p>Completa tus datos para recibir tu invitación al club y la guía de maridajes.</p>
+                <form id="club-signup-form">
+                    <div class="form-group">
+                        <label for="username">Nombre Completo</label>
+                        <input type="text" id="username" placeholder="Ej. Abrahan Carrasco" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="useremail">Correo Electrónico</label>
+                        <input type="email" id="useremail" placeholder="Ej. abrahan@correo.cl" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="favoritemeat">Corte de Carne Favorito</label>
+                        <select id="favoritemeat">
+                            <option value="lomo-vetado">Lomo Vetado</option>
+                            <option value="cordero">Cordero al Palo</option>
+                            <option value="costillar">Costillar de Cerdo</option>
+                            <option value="plateada">Plateada al Horno / Asada</option>
+                            <option value="entrañas">Entrañas Premium</option>
+                        </select>
+                    </div>
+                    <div class="form-terms">
+                        <input type="checkbox" id="terms" required checked>
+                        <label for="terms">Acepto recibir recetas, tips y promociones exclusivas. Confirmo que soy mayor de 18 años.</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                        <span id="btn-text">Unirme al Club</span>
+                        <i class="fa-solid fa-paper-plane" id="btn-icon"></i>
+                    </button>
+                </form>
+                <div class="form-success-msg d-none" id="success-msg">
+                    <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>¡Bienvenido al Club, Asador!</h3>
+                    <p>Hemos enviado un correo a tu casilla con tu primera guía de maridaje y tu código de socio VIP de Fundo del Horno.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-title">FUNDO DEL HORNO</span>
+                    <span class="logo-sub">Tradición & Humo</span>
+                </a>
+                <p>El pisco premium para los amantes de las brasas. Respetando el origen chileno, el campo y la cultura del fuego.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <a href="#proceso">El Secreto</a>
+                <a href="#productos">Colección</a>
+                <a href="#maridaje">El Maridador</a>
+                <a href="#club">Club</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contacto & Ubicación</h4>
+                <p><i class="fa-solid fa-map-location-dot"></i> Valle del Elqui & Colchagua, Chile</p>
+                <p><i class="fa-solid fa-envelope"></i> contacto@fundodelhorno.cl</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <div class="legal-warning">
+                BEBER CON MODERACIÓN. PROHIBIDA SU VENTA A MENORES DE 18 AÑOS. PRODUCTO NO APTO PARA VEGANOS.
+            </div>
+            <p>&copy; 2026 Fundo del Horno. Todos los derechos reservados. Diseñado bajo las raíces de la tradición del campo chileno.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
